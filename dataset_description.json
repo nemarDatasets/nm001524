@@ -1,0 +1,39 @@
+{
+  "Name": "Effect of time-restricted eating on neurovascular coupling response in older adults: A pilot trial",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Langley, Ana Clara",
+    "Yabluchanskiy, Andriy"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17632/d68zj7z7nf",
+    "https://data.mendeley.com/datasets/d68zj7z7nf",
+    "https://doi.org/10.1093/geroni/igae098.3956",
+    "https://doi.org/10.1093/pnasnexus/pgae505"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "ca02b73ce3",
+      "CodeURL": "https://github.com/nemarDatasets/nm000871/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://data.mendeley.com/datasets/d68zj7z7nf",
+      "DOI": "10.17632/d68zj7z7nf.1",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite Langley, Ana Clara, Yabluchanskiy, Andriy. \"Effect of time-restricted eating on neurovascular coupling response in older adults: A pilot trial\". https://data.mendeley.com/datasets/d68zj7z7nf, and this NEMAR deposit.",
+  "Funding": [
+    "National Institute on Aging"
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "University of Oklahoma Health Campus IRB approved protocol #14856."
+  ]
+}

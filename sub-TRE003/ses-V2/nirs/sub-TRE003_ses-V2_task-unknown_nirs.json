@@ -1,0 +1,11 @@
+{
+  "TaskName": "unknown",
+  "SamplingFrequency": 3.90625,
+  "NIRSChannelCount": 96,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 16,
+  "RecordingDuration": 398.336,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "ManufacturersModelName": "NIRScoutX 64x32"
+}

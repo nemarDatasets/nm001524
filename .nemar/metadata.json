@@ -1,0 +1,102 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Langley, Ana Clara": {},
+    "Yabluchanskiy, Andriy": {
+      "orcid": "0000-0002-9648-7161",
+      "affiliations": [
+        {
+          "name": "Oklahoma Center for Geroscience and Healthy Brain Aging, University of Oklahoma Health Sciences , Oklahoma City, OK 73104 ,"
+        },
+        {
+          "name": "Department of Neurosurgery, Vascular Cognitive Impairment and Neurodegeneration Program, University of Oklahoma Health Sciences , Oklahoma City, OK 73104 ,"
+        },
+        {
+          "name": "Department of Health Promotion Sciences, College of Public Health, University of Oklahoma Health Sciences , Oklahoma City, OK 73104 ,"
+        },
+        {
+          "name": "Peggy and Charles Stephenson Cancer Center, University of Oklahoma Health Sciences , Oklahoma City, OK 73104 ,"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/d68zj7z7nf.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.17632/d68zj7z7nf",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1093/geroni/igae098.3956",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1093/pnasnexus/pgae505",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001524",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001524",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "National Institute on Aging"
+    }
+  ],
+  "title": "Effect of time-restricted eating on neurovascular coupling response in older adults: A pilot trial",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "18.07 MB (13 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a pilot trial of time-restricted eating (TRE) in older adults. It examines whether TRE affects neurovascular coupling, a marker of cerebromicrovascular endothelial function linked to cognitive decline in aging. Six participants were recorded before and after the intervention with a NIRx NIRScoutX system, and the recordings are converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScoutX 64x32 system at 3.90625 Hz using 760 and 850 nm wavelengths. Each participant had two sessions, before (V1) and after (V2) the time-restricted-eating intervention. Raw continuous-wave intensity was converted from NIRx format to SNIRF with template optode positions and stimulus events from the header markers.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "neurovascular coupling"
+    },
+    {
+      "term": "time-restricted eating"
+    },
+    {
+      "term": "aging"
+    },
+    {
+      "term": "cerebrovascular function"
+    },
+    {
+      "term": "older adults"
+    }
+  ],
+  "source_hash": "396327e8ca84c352ec6e13d395875c3297558ee48cc6eecd7182d485c874df68"
+}

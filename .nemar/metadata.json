@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Effect of time-restricted eating on neurovascular coupling response in older adults: A pilot trial",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a pilot trial of time-restricted eating (TRE) in older adults. It examines whether TRE improves neurovascular coupling, a marker of cerebromicrovascular endothelial function that is impaired in aging and linked to cognitive decline. Six participants were recorded before and after the intervention with a NIRx NIRScoutX system, and the data are provided in BIDS-NIRS (SNIRF) format.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScoutX 64x32 at 3.90625 Hz using 760 and 850 nm wavelengths. Each participant was recorded at two visits, one before and one after the time-restricted-eating intervention. Stimulus events were exported from the NIRx header markers. Optode positions are template positions from the NIRStar probeInfo files.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Langley, Ana Clara": {},
     "Yabluchanskiy, Andriy": {
@@ -21,6 +26,29 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "neurovascular coupling"
+    },
+    {
+      "term": "time-restricted eating"
+    },
+    {
+      "term": "aging"
+    },
+    {
+      "term": "older adults"
+    },
+    {
+      "term": "cerebrovascular function"
+    },
+    {
+      "term": "pilot trial"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/d68zj7z7nf.1",
@@ -58,14 +86,11 @@
       "funder_name": "National Institute on Aging"
     }
   ],
-  "title": "Effect of time-restricted eating on neurovascular coupling response in older adults: A pilot trial",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "18.07 MB (13 files)"
   ],
@@ -75,28 +100,6 @@
     ".md",
     ".snirf",
     ".tsv"
-  ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a pilot trial of time-restricted eating (TRE) in older adults. It examines whether TRE affects neurovascular coupling, a marker of cerebromicrovascular endothelial function linked to cognitive decline in aging. Six participants were recorded before and after the intervention with a NIRx NIRScoutX system, and the recordings are converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScoutX 64x32 system at 3.90625 Hz using 760 and 850 nm wavelengths. Each participant had two sessions, before (V1) and after (V2) the time-restricted-eating intervention. Raw continuous-wave intensity was converted from NIRx format to SNIRF with template optode positions and stimulus events from the header markers.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "neurovascular coupling"
-    },
-    {
-      "term": "time-restricted eating"
-    },
-    {
-      "term": "aging"
-    },
-    {
-      "term": "cerebrovascular function"
-    },
-    {
-      "term": "older adults"
-    }
   ],
   "source_hash": "396327e8ca84c352ec6e13d395875c3297558ee48cc6eecd7182d485c874df68"
 }

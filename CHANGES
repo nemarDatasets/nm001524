@@ -1,4 +1,7 @@
-1.0.1 2026-12-16
+1.0.2	2026-12-20
+  - Remove GeneratedBy CodeURL pointing to private nm000871, rename README to README.md, write official NEMAR CC-BY-4.0 LICENSE file, and normalize CHANGES headers.
+
+1.0.1	2026-12-16
   - Fixed README discrepancies to match repository inventory: clarified 2 sessions per participant (ses-V1, ses-V2; 12 SNIRF recordings total) and 96 channels per recording, removed stale references to non-existent code/ directories, and removed contradictory 'no associated paper identified' note.
 
 1.0.0	2026-12-15

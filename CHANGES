@@ -1,8 +1,11 @@
+1.0.3	2026-12-20
+  - Clarify README wording regarding omitted conversion scripts directory (avoiding false code/ path reference).
+
 1.0.2	2026-12-20
   - Remove GeneratedBy CodeURL pointing to private nm000871, rename README to README.md, write official NEMAR CC-BY-4.0 LICENSE file, and normalize CHANGES headers.
 
 1.0.1	2026-12-16
-  - Fixed README discrepancies to match repository inventory: clarified 2 sessions per participant (ses-V1, ses-V2; 12 SNIRF recordings total) and 96 channels per recording, removed stale references to non-existent code/ directories, and removed contradictory 'no associated paper identified' note.
+  - Fixed README discrepancies to match repository inventory: clarified 2 sessions per participant (ses-V1, ses-V2; 12 SNIRF recordings total) and 96 channels per recording, removed stale references to non-existent conversion script directories, and removed contradictory 'no associated paper identified' note.
 
 1.0.0	2026-12-15
   - Clean-history BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.

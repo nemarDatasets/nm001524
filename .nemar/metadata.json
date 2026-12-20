@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effect of time-restricted eating on neurovascular coupling response in older adults: A pilot trial",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a pilot trial of time-restricted eating (TRE) in older adults. It examines whether TRE affects neurovascular coupling, a measure of cerebromicrovascular endothelial function that declines with age and is linked to cognitive decline. Six participants were recorded in two sessions, before and after the intervention, with a NIRx continuous-wave system. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScoutX 64x32 system at 760 and 850 nm and a sampling rate of 3.90625 Hz. Each recording has 48 source-detector pairs (96 channels). Each participant had two visits, one before and one after the time-restricted-eating intervention. The NIRx exports were converted to SNIRF 1.1 without filtering or resampling, and optode positions come from template NIRStar probe files.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a pilot trial of time-restricted eating (TRE) in older adults. Neurovascular coupling responses were measured in 6 participants before and after the intervention, using a NIRx NIRScoutX system with 760 and 850 nm wavelengths. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScoutX 64x32 at 3.90625 Hz, using 16 sources and 48 source-detector channels at 760 and 850 nm. Each participant had two sessions, one before and one after the TRE intervention. NIRx exports were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,15 +40,10 @@
       "term": "aging"
     },
     {
+      "term": "cerebrovascular function"
+    },
+    {
       "term": "older adults"
-    },
-    {
-      "term": "endothelial function"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -104,5 +99,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "d0895925c4354f83806b8c67f4b5f9364f767535705deeb99a9774cfa185766e"
+  "source_hash": "d5ef433282ff9778780e7946ce078441203ee755d37198cabafbbdbed7934192"
 }

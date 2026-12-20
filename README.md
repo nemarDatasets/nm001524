@@ -9,7 +9,7 @@ Aging results in significant impairment of cerebromicrovascular endothelial func
 
 ## Citation and contact
 
-Langley, Ana Clara, Yabluchanskiy, Andriy. "Effect of time-restricted eating on neurovascular coupling response in older adults: A pilot trial". https://data.mendeley.com/datasets/d68zj7z7nf. This deposit is a preserving BIDS structure BIDS conversion of that release.
+Langley, Ana Clara, Yabluchanskiy, Andriy. "Effect of time-restricted eating on neurovascular coupling response in older adults: A pilot trial". https://data.mendeley.com/datasets/d68zj7z7nf. This deposit is a BIDS-NIRS conversion of that release.
 
 ## Source
 
@@ -30,7 +30,7 @@ Langley, Ana Clara, Yabluchanskiy, Andriy. "Effect of time-restricted eating on 
 
 ## At a glance
 
-- 6 participant(s); 2 sessions per participant (`ses-V1`, `ses-V2`); 12 SNIRF recording(s) total; 96 `NIRSCWAMPLITUDE` channels per recording (48 source-detector pairs at 760 and 850 nm); task(s): unknown; device (sidecar): NIRx Medizintechnik GmbH NIRScoutX 64x32; sampling 3.90625 Hz (conversion is preserving BIDS structure; details in Conversion below).
+- 6 participant(s); 2 sessions per participant (`ses-V1`, `ses-V2`); 12 SNIRF recording(s) total; 96 `NIRSCWAMPLITUDE` channels per recording (48 source-detector pairs at 760 and 850 nm); task(s): unknown; device (sidecar): NIRx Medizintechnik GmbH NIRScoutX 64x32; sampling 3.90625 Hz (rounded to 3.91 Hz in BIDS summaries) (conversion preserves the original signal values in BIDS-NIRS format; details in Conversion below).
 
 ## Contents of this copy
 
@@ -94,3 +94,9 @@ Langley, Ana Clara, Yabluchanskiy, Andriy. "Effect of time-restricted eating on 
 - Disagrees (0): nothing.
 ## SNIRF container notes
 - All 12 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+
+## File Layout
+
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `task-unknown_events.json`, `CHANGES`, `README.md`, `LICENSE`: BIDS root metadata, root event definitions, and official CC-BY-4.0 license text.
+- `sub-TRE001/`, `sub-TRE003/`, `sub-TRE004/`, `sub-TRE005/`, `sub-TRE006/`, `sub-TRE008/`: Each contains `ses-V1/` and `ses-V2/` session directories with `ses-*_scans.tsv` (acquisition dates scrubbed) and `nirs/` holding `*_task-unknown_nirs.snirf`, `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json` (12 SNIRF recordings total, 96 channels each at 3.91 Hz).
+- `derivatives/neuralreport/`: Quality-control report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).

@@ -1,3 +1,6 @@
+1.0.4	2026-12-20
+  - Replace internal converter label in GeneratedBy.Name, add rounded 3.91 Hz sampling rate and complete File Layout section in README.md, clean up garbled BIDS conversion phrasing, and clarify confirmed PNAS Nexus publication reference.
+
 1.0.3	2026-12-20
   - Clarify README wording regarding omitted conversion scripts directory (avoiding false code/ path reference).
 

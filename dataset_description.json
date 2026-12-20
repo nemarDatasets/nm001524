@@ -15,7 +15,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "BIDS-NIRS conversion pipeline",
       "Version": "ca02b73ce3",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
@@ -31,7 +31,7 @@
   "Funding": [
     "National Institute on Aging"
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "EthicsApprovals": [
     "University of Oklahoma Health Campus IRB approved protocol #14856."
   ]

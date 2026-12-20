@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effect of time-restricted eating on neurovascular coupling response in older adults: A pilot trial",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a pilot trial of time-restricted eating (TRE) in older adults. Neurovascular coupling responses were measured in 6 participants before and after the intervention, using a NIRx NIRScoutX system with 760 and 850 nm wavelengths. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScoutX 64x32 at 3.90625 Hz, using 16 sources and 48 source-detector channels at 760 and 850 nm. Each participant had two sessions, one before and one after the TRE intervention. NIRx exports were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a pilot trial of time-restricted eating (TRE) in older adults. It examines the effect of TRE on neurovascular coupling, a measure of cerebromicrovascular function that declines with aging and is linked to cognitive decline. Six participants were recorded in two sessions, before and after the intervention, using a NIRx continuous-wave system. The data are converted to BIDS-NIRS (SNIRF) from the original Mendeley Data release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScoutX 64x32 device at 760 and 850 nm, sampled at 3.90625 Hz. Each recording has 48 source-detector pairs. Participants were recorded in two visits, before (ses-V1) and after (ses-V2) the time-restricted-eating intervention. Event markers were taken from the NIRx headers. Optode positions are template positions from NIRStar probeInfo files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,10 +40,13 @@
       "term": "aging"
     },
     {
+      "term": "older adults"
+    },
+    {
       "term": "cerebrovascular function"
     },
     {
-      "term": "older adults"
+      "term": "pilot trial"
     }
   ],
   "related_identifiers": [
@@ -99,5 +102,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "d5ef433282ff9778780e7946ce078441203ee755d37198cabafbbdbed7934192"
+  "source_hash": "7938f1ec2d66584298089b859898dd953302ce50352ffe1a4f9fa6870cc10cbb"
 }

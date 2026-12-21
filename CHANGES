@@ -1,3 +1,6 @@
+1.0.7	2026-12-21
+  - Remove private repository identifier from CHANGES 1.0.2.
+
 1.0.6	2026-12-21
   - Replace truncated Overview sentence ending in [...] in README.md with a complete description.
 
@@ -11,7 +14,7 @@
   - Clarify README wording regarding omitted conversion scripts directory (avoiding false code/ path reference).
 
 1.0.2	2026-12-20
-  - Remove GeneratedBy CodeURL pointing to private nm000871, rename README to README.md, write official NEMAR CC-BY-4.0 LICENSE file, and normalize CHANGES headers.
+  - Remove GeneratedBy CodeURL pointing to an inaccessible private repository, rename README to README.md, write official NEMAR CC-BY-4.0 LICENSE file, and normalize CHANGES headers.
 
 1.0.1	2026-12-16
   - Fixed README discrepancies to match repository inventory: clarified 2 sessions per participant (ses-V1, ses-V2; 12 SNIRF recordings total) and 96 channels per recording, removed stale references to non-existent conversion script directories, and removed contradictory 'no associated paper identified' note.

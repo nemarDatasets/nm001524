@@ -1,3 +1,6 @@
+1.0.6	2026-12-21
+  - Replace truncated Overview sentence ending in [...] in README.md with a complete description.
+
 1.0.5	2026-12-21
   - Remove absent ses-*_scans.tsv from README.md File Layout, align ## Source publication line with confirmed PNAS Nexus paper (pgae505), and remove literal '[...]' truncation.
 

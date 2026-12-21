@@ -2,9 +2,9 @@
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
-## Original description (repository metadata, shortened)
+## Overview
 
-Aging results in significant impairment of cerebromicrovascular endothelial function, which promotes neurovascular coupling (NVC) dysfunction and is linked to the genesis of cognitive decline. Time-restricted eating (TRE) can improve macrovascular endothelial function, but its effect on [...]
+Aging results in significant impairment of cerebromicrovascular endothelial function, which promotes neurovascular coupling (NVC) dysfunction and is linked to the genesis of cognitive decline. This pilot trial investigates the effect of time-restricted eating (TRE) on neurovascular coupling response in older adults.
 
 
 ## Citation and contact

@@ -1,3 +1,6 @@
+1.0.5	2026-12-21
+  - Remove absent ses-*_scans.tsv from README.md File Layout, align ## Source publication line with confirmed PNAS Nexus paper (pgae505), and remove literal '[...]' truncation.
+
 1.0.4	2026-12-20
   - Replace internal converter label in GeneratedBy.Name, add rounded 3.91 Hz sampling rate and complete File Layout section in README.md, clean up garbled BIDS conversion phrasing, and clarify confirmed PNAS Nexus publication reference.
 

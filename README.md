@@ -19,7 +19,7 @@ Langley, Ana Clara, Yabluchanskiy, Andriy. "Effect of time-restricted eating on 
 - Creators (repository metadata): Langley, Ana Clara; Yabluchanskiy, Andriy
 - Publication year: 2024
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Candidate paper (census link probable, not confirmed): doi:10.1093/geroni/igae098.3956 (EFFECT OF TIME-RESTRICTED EATING ON NEUROVASCULAR COUPLING AND METABOLIC PROFILE IN OLDER ADULTS)
+- Associated publication: doi:10.1093/pnasnexus/pgae505 (confirmed; conference abstract: doi:10.1093/geroni/igae098.3956)
 
 
 ## Licence and ethics status (2026-12-01)
@@ -30,7 +30,7 @@ Langley, Ana Clara, Yabluchanskiy, Andriy. "Effect of time-restricted eating on 
 
 ## At a glance
 
-- 6 participant(s); 2 sessions per participant (`ses-V1`, `ses-V2`); 12 SNIRF recording(s) total; 96 `NIRSCWAMPLITUDE` channels per recording (48 source-detector pairs at 760 and 850 nm); task(s): unknown; device (sidecar): NIRx Medizintechnik GmbH NIRScoutX 64x32; sampling 3.90625 Hz (rounded to 3.91 Hz in BIDS summaries) (conversion preserves the original signal values in BIDS-NIRS format; details in Conversion below).
+- 6 participant(s); 2 sessions per participant (`ses-V1`, `ses-V2`); 12 SNIRF recording(s) total; 96 `NIRSCWAMPLITUDE` channels per recording (48 source-detector pairs at 760 and 850 nm); task(s): unknown; device (sidecar): NIRx Medizintechnik GmbH NIRScoutX 64x32; sampling 3.90625 Hz (rounded to 3.91 Hz in BIDS summaries) (conversion preserves the original signal values in BIDS-NIRS format).
 
 ## Contents of this copy
 
@@ -90,7 +90,7 @@ Langley, Ana Clara, Yabluchanskiy, Andriy. "Effect of time-restricted eating on 
 - Verified against the associated PNAS Nexus paper (no conversion scripts directory is included in this deposit).
 - Agrees (6): device.make (NIRx); device.model (NIRScout); device.wavelengths_nm (760, 850); placement.n_sources (16); placement.n_detectors (16); participants.n (6).
 - Filled in from the paper (1): ReferencesAndLinks = https://doi.org/10.1093/pnasnexus/pgae505 in dataset_description.json (the paper).
-- Stated by the paper, not in the BIDS metadata of this deposit (not written into data or participant files) (6): placement.anchors_10_20 (F3, AF7, AF3, Fz, Fpz, AF4, F4, AF8, FC6, C4, FC2, CP2, FC1, CP1, C3, FC5, F5, F [...]); placement.regions (prefrontal cortex, motor cortex); participants.age_mean (60.2); participants.age_sd (3.9); participants.age_unit (years); participants.population (older adults).
+- Stated by the paper, not in the BIDS metadata of this deposit (not written into data or participant files) (6): placement.anchors_10_20 (F3, AF7, AF3, Fz, Fpz, AF4, F4, AF8, FC6, C4, FC2, CP2, FC1, CP1, C3, FC5, F5, Fp1, Fp2, etc.); placement.regions (prefrontal cortex, motor cortex); participants.age_mean (60.2); participants.age_sd (3.9); participants.age_unit (years); participants.population (older adults).
 - Disagrees (0): nothing.
 ## SNIRF container notes
 - All 12 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
@@ -98,5 +98,5 @@ Langley, Ana Clara, Yabluchanskiy, Andriy. "Effect of time-restricted eating on 
 ## File Layout
 
 - `dataset_description.json`, `participants.tsv`, `participants.json`, `task-unknown_events.json`, `CHANGES`, `README.md`, `LICENSE`: BIDS root metadata, root event definitions, and official CC-BY-4.0 license text.
-- `sub-TRE001/`, `sub-TRE003/`, `sub-TRE004/`, `sub-TRE005/`, `sub-TRE006/`, `sub-TRE008/`: Each contains `ses-V1/` and `ses-V2/` session directories with `ses-*_scans.tsv` (acquisition dates scrubbed) and `nirs/` holding `*_task-unknown_nirs.snirf`, `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json` (12 SNIRF recordings total, 96 channels each at 3.91 Hz).
+- `sub-TRE001/`, `sub-TRE003/`, `sub-TRE004/`, `sub-TRE005/`, `sub-TRE006/`, `sub-TRE008/`: Each contains `ses-V1/` and `ses-V2/` session directories with `nirs/` holding `*_task-unknown_nirs.snirf`, `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json` (12 SNIRF recordings total, 96 channels each at 3.91 Hz).
 - `derivatives/neuralreport/`: Quality-control report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).

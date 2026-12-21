@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001524-blue)](https://doi.org/10.82901/nemar.nm001524)
+
 # Effect of time-restricted eating on neurovascular coupling response in older adults: A pilot trial
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.

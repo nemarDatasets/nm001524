@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effect of time-restricted eating on neurovascular coupling response in older adults: A pilot trial",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a pilot trial of time-restricted eating (TRE) in older adults. Six participants were recorded before and after the intervention to assess neurovascular coupling, a marker of cerebromicrovascular endothelial function that is impaired with aging and linked to cognitive decline. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScoutX 64x32 system (760 and 850 nm, 3.90625 Hz, 16 sources, 48 source-detector channels). Each participant had two sessions, before and after the time-restricted eating intervention. Stimulus events came from the NIRx header marker tables.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from older adults in a pilot trial of time-restricted eating (TRE). It examines the effect of TRE on neurovascular coupling, which is impaired in aging and linked to cognitive decline. Six participants were recorded in two sessions, before and after the intervention, with a NIRx continuous-wave system. The data are a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScoutX 64x32 device at 760 and 850 nm and a sampling rate of 3.90625 Hz. Each of 6 participants was recorded in two sessions, before (V1) and after (V2) the time-restricted eating intervention. Each recording has 48 source-detector pairs, giving 96 channels. Events were taken from the NIRx header marker tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,10 +40,10 @@
       "term": "aging"
     },
     {
-      "term": "older adults"
+      "term": "cerebrovascular function"
     },
     {
-      "term": "cerebrovascular function"
+      "term": "older adults"
     }
   ],
   "related_identifiers": [
@@ -99,5 +99,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "33ebe44d352b8386bbfa266cc89f15f28f9c32ae44dd39af26071233cb6cedc1"
+  "source_hash": "c04e97b376d4fa51ec0094f2735f35f76229e4f59c7808f3f183336592b3e41e"
 }

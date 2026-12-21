@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effect of time-restricted eating on neurovascular coupling response in older adults: A pilot trial",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from older adults in a pilot trial of time-restricted eating (TRE). It examines the effect of TRE on neurovascular coupling, which is impaired in aging and linked to cognitive decline. Six participants were recorded in two sessions, before and after the intervention, with a NIRx continuous-wave system. The data are a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScoutX 64x32 device at 760 and 850 nm and a sampling rate of 3.90625 Hz. Each of 6 participants was recorded in two sessions, before (V1) and after (V2) the time-restricted eating intervention. Each recording has 48 source-detector pairs, giving 96 channels. Events were taken from the NIRx header marker tables.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a pilot trial of time-restricted eating (TRE) in older adults. Aging impairs cerebromicrovascular endothelial function, which promotes neurovascular coupling dysfunction and is linked to cognitive decline. Six participants were recorded before and after the TRE intervention (two sessions each) with a continuous-wave NIRx system, and the data are provided in BIDS-NIRS (SNIRF) format.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScoutX 64x32 at 760 and 850 nm (48 source-detector pairs, about 3.91 Hz sampling). Each participant was recorded at two visits, before and after the time-restricted eating intervention. Original NIRx exports were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,10 +40,13 @@
       "term": "aging"
     },
     {
+      "term": "older adults"
+    },
+    {
       "term": "cerebrovascular function"
     },
     {
-      "term": "older adults"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -65,7 +68,7 @@
     {
       "identifier": "10.1093/pnasnexus/pgae505",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001524",
@@ -99,5 +102,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c04e97b376d4fa51ec0094f2735f35f76229e4f59c7808f3f183336592b3e41e"
+  "source_hash": "208123ad8a2a26e3dab04d1f51ee3fe803030f4ae75c0dc9beff77f6f3935130"
 }

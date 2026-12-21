@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effect of time-restricted eating on neurovascular coupling response in older adults: A pilot trial",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a pilot trial of time-restricted eating (TRE) in older adults. Aging impairs cerebromicrovascular endothelial function, which promotes neurovascular coupling dysfunction and is linked to cognitive decline. Six participants were recorded before and after the TRE intervention (two sessions each) with a continuous-wave NIRx system, and the data are provided in BIDS-NIRS (SNIRF) format.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScoutX 64x32 at 760 and 850 nm (48 source-detector pairs, about 3.91 Hz sampling). Each participant was recorded at two visits, before and after the time-restricted eating intervention. Original NIRx exports were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a pilot trial of time-restricted eating (TRE) in older adults, examining its effect on neurovascular coupling (NVC) response. Six participants were recorded in two sessions, before and after the TRE intervention, using a NIRx NIRScoutX system at 760 and 850 nm. Aging impairs cerebromicrovascular endothelial function and promotes NVC dysfunction linked to cognitive decline, and this trial tests whether TRE can influence that response. This is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScoutX 64x32 device at 3.90625 Hz, using 16 sources and 16 detectors (48 source-detector pairs) at 760 and 850 nm. Each participant was recorded in two sessions, before and after the time-restricted-eating intervention. NIRx exports were converted to SNIRF 1.1 without filtering or resampling, and template optode positions from NIRStar probeInfo files were included.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,6 +31,9 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "neurovascular coupling"
     },
     {
@@ -40,13 +43,10 @@
       "term": "aging"
     },
     {
-      "term": "older adults"
-    },
-    {
       "term": "cerebrovascular function"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "older adults"
     }
   ],
   "related_identifiers": [
@@ -68,7 +68,7 @@
     {
       "identifier": "10.1093/pnasnexus/pgae505",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001524",
@@ -102,5 +102,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "208123ad8a2a26e3dab04d1f51ee3fe803030f4ae75c0dc9beff77f6f3935130"
+  "source_hash": "5cda2bb6751b553cd51bdb1f9ea6686e82fb702a6882c6aab4f907c4e746e50f"
 }

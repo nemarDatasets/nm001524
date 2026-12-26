@@ -27,7 +27,7 @@ Langley, Ana Clara, Yabluchanskiy, Andriy. "Effect of time-restricted eating on 
 ## Licence and ethics status (2026-12-01)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence declared by the source repository).
-- Ethics approvals recorded in dataset_description.json: University of Oklahoma Health Campus IRB approved protocol #14856..
+- Ethics approvals recorded in dataset_description.json: University of Oklahoma Health Campus IRB approved protocol #14856.
 
 
 ## At a glance
@@ -90,10 +90,7 @@ Langley, Ana Clara, Yabluchanskiy, Andriy. "Effect of time-restricted eating on 
 - Paper: Ana Clara da C. Pinaffi‐Langley (first author) (2024). Energy metabolism dysregulation, cerebrovascular aging, and time-restricted eating: Current evidence and proof-of-concept findings. PNAS Nexus. https://doi.org/10.1093/pnasnexus/pgae505
 - Association with this dataset: confirmed: the paper cites this dataset in its Data Citations ("Langley AC, Yabluchanskiy A. 2024. Effect of time-restricted eating on neurovascular coupling response in older adults: a pilot trial [dataset]. Mendeley Data. V1. Amsterdam: Elsevier. [Updated 2024 Nov 7]. 10.17632/d68zj7z7nf.1") and describes the same pilot: 6 participants (100% female, mean age 60.2 years) with NIRScout recordings before and after 6 months of time-restricted eating, matching the 6 subjects and 2 sessions per subject (12 recordings total) here.
 - Verified against the associated PNAS Nexus paper (no conversion scripts directory is included in this deposit).
-- Agrees (6): device.make (NIRx); device.model (NIRScout); device.wavelengths_nm (760, 850); placement.n_sources (16); placement.n_detectors (16); participants.n (6).
-- Filled in from the paper (1): ReferencesAndLinks = https://doi.org/10.1093/pnasnexus/pgae505 in dataset_description.json (the paper).
-- Stated by the paper, not in the BIDS metadata of this deposit (not written into data or participant files) (6): placement.anchors_10_20 (F3, AF7, AF3, Fz, Fpz, AF4, F4, AF8, FC6, C4, FC2, CP2, FC1, CP1, C3, FC5, F5, Fp1, Fp2, etc.); placement.regions (prefrontal cortex, motor cortex); participants.age_mean (60.2); participants.age_sd (3.9); participants.age_unit (years); participants.population (older adults).
-- Disagrees (0): nothing.
+
 ## SNIRF container notes
 - All 12 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
 

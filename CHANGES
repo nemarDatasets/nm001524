@@ -1,3 +1,6 @@
+1.0.8	2026-12-26
+  - Remove internal verification-ledger bullets from README.md Contents and Paper sections and fix a doubled full stop in the Ethics approval line.
+
 1.0.7	2026-12-21
   - Remove private repository identifier from CHANGES 1.0.2.
 

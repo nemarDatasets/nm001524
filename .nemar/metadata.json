@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effect of time-restricted eating on neurovascular coupling response in older adults: A pilot trial",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a pilot trial of time-restricted eating (TRE) in older adults. It examines neurovascular coupling responses, which are impaired in aging and linked to cognitive decline. Six participants were recorded in two sessions, before and after the TRE intervention. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScoutX 64x32 system at 760 and 850 nm (48 source-detector pairs, 3.91 Hz sampling). Each participant was recorded at two visits, before and after the time-restricted-eating intervention. NIRx exports were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a pilot trial of time-restricted eating (TRE) in older adults. Six participants were recorded in two sessions, before and after the TRE intervention, to assess neurovascular coupling (NVC) responses. Aging impairs cerebromicrovascular endothelial function and promotes NVC dysfunction linked to cognitive decline. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScoutX 64x32 system at 760 and 850 nm. Sampling was 3.90625 Hz, with 48 source-detector channel pairs per recording. Each participant had two sessions, before (V1) and after (V2) the time-restricted eating intervention. NIRx exports were converted to SNIRF without filtering or resampling, and optode positions come from template probeInfo files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,6 +31,9 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "neurovascular coupling"
     },
     {
@@ -40,10 +43,10 @@
       "term": "aging"
     },
     {
-      "term": "cerebrovascular function"
+      "term": "older adults"
     },
     {
-      "term": "older adults"
+      "term": "cerebrovascular function"
     }
   ],
   "related_identifiers": [
@@ -99,5 +102,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "55cc555311e318d12f179d662024fe9d885da385bab88f7f2d8d6b120445a807"
+  "source_hash": "66dcd02cd9a1cc12a056552cb7643d10432b00cb6a8468cb101aa4d794246803"
 }
